@@ -1,0 +1,9 @@
+time,phase,action,rationale
+08:05,Detection,Review unusual privileged login,Privileged access is outside the expected maintenance pattern
+08:18,Analysis,Correlate identity endpoint BMS and scheduler telemetry,Administrative activity is outside the approved maintenance window
+08:32,Containment,Revoke credential and isolate management plane,Limit lateral movement without unnecessary facility shutdown
+08:50,Containment,Freeze carbon-aware workload migration,Prevent unsafe or attacker-controlled workload placement
+09:35,Eradication,Remove persistence rotate secrets and targeted rebuild,Reduce unnecessary compute storage and hardware use
+11:20,Recovery,Restore verified critical services,Establish trusted management and cooling monitoring
+13:10,Recovery,Gradually restore carbon-aware scheduling,Resume deferrable workload optimization after integrity validation
+14:00,Post-Incident,Document lessons and resource use,Improve security resilience and sustainable recovery
